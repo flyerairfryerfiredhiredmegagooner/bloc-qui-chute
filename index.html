@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta charset="UTF-8">
+    <title>Jeu de Descente</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Sauvez le carré !</h1>
+    <p> score : <span id="score">0</span> </p>
+
+    <div id="jeu"> 
+        <div id="ennemi"></div>
+        <div id="joueur"></div>
+    </div>
+	
+    <div id="commandes"> 
+        <button id="gauche">gauche</button>
+        <button id="droite">droite</button>
+    </div>
+	
+    <audio id="music" loop>
+        <source src="Wham! - Last Christmas (Official Video).mp3" type="audio/mpeg">
+    </audio>	
+
+    <script src="script.js"></script>
+</body>
+</html>
